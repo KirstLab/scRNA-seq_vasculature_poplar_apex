@@ -23,12 +23,12 @@ rule generates_raw_counts_from_rds:
         expand("{file}", file = config["rds_file_spec1"]),
         expand("{file}", file = config["rds_file_spec2"]),
     params:
-        out_dir1 = config["raw_couns_location"]["species1"],
-        out_dir2 = config["raw_couns_location"]["species2"],
+        out_dir1 = config["raw_counts_location"]["species1"],
+        out_dir2 = config["raw_counts_location"]["species2"],
     output:
-        expand("{test}{file}", test=config["raw_couns_location"]["species1"],
+        expand("{test}{file}", test=config["raw_counts_location"]["species1"],
         file = config["drop_util_outs"]),
-        expand("{test}{file}", test=config["raw_couns_location"]["species2"],
+        expand("{test}{file}", test=config["raw_counts_location"]["species2"],
         file = config["drop_util_outs"]),
     shell:
         """
@@ -43,10 +43,10 @@ rule generates_raw_counts_from_rds:
 rule converting_gene_IDs:
     input:
         expand("{file}", file = config["1to1_orthologs"]),
-        expand("{test}{file}", test=config["raw_couns_location"]["species2"],
+        expand("{test}{file}", test=config["raw_counts_location"]["species2"],
         file = config["drop_util_outs"])[1]
     params:
-        out_dir2 = config["raw_couns_location"]["species2"],
+        out_dir2 = config["raw_counts_location"]["species2"],
     output:
         expand("data/species2/{file}", file = config["inp_for_seurat"])
     shell:
