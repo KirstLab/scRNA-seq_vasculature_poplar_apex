@@ -27,8 +27,6 @@ suppressMessages(require(tradeSeq))
 set.seed(1407)
 
 opts <- docopt(doc)
-save.image("test.rda")
-#load("test.rda")
 
 BPPARAM <- BiocParallel::bpparam()
 BPPARAM$workers <- 2 # use N cores

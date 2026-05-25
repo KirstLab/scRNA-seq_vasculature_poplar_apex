@@ -15,7 +15,6 @@ suppressMessages(require(docopt))
 set.seed(1407)
 
 opts <- docopt(doc)
-save.image("test.rda")
 
 vasc_arab <- readRDS(opts$`<input1>`)
 arabidopsis <- vasc_arab@assays$RNA@counts
