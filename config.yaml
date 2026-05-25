@@ -6,7 +6,7 @@ known_markers_for_vis: "NEW_list_of_genes_for_the_heatmap_final_vasculature.csv"
 1to1_orthologs: "Mappings_Populus_1to1_Arabidopsis_oct_28.txt"
 
 # generates_raw_counts_from_rds
-raw_couns_location:
+raw_counts_location:
     species1: "data/species1/"
     species2: "data/species2/"
 

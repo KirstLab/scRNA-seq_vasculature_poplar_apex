@@ -15,8 +15,6 @@ suppressMessages(require(docopt))
 set.seed(1407)
 
 opts <- docopt(doc)
-save.image("converting_poplar_ids_to_arabidopsis.rda")
-#load("converting_poplar_ids_to_arabidopsis.rda")
 
 ##########################################
 #####   Using a list of orthologs    #####

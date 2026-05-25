@@ -26,8 +26,6 @@ suppressMessages(require(ggthemes))
 set.seed(1407)
 
 opts <- docopt(doc)
-save.image("trajectory_inference_analysis_and_comparison.rda")
-#load("trajectory_inference_analysis_and_comparison.rda")
 
 # Loads the dataset
 sc_data <- readRDS(opts$`<input1>`)
